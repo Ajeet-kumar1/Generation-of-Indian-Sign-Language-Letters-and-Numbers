@@ -86,7 +86,7 @@ The comeplete training is given in three major steps.
 
 If you have your own dataset then add the path of dataset in ```main.py``` file else if you want to use our dataset then follow given steps:
 
-(i) Download the dataset videos from [this link](https://drive.google.com/drive/folders/1EQfkP9LGNqL8WkwscS7TvQWAQgEjbJxG?usp=sharing)
+(i) Download the dataset videos from [this link](https://huggingface.co/datasets/aidataset1016/Indian-Sign-Language-High-Quality-Data)
 
 (ii) Now extract zip file.
 
