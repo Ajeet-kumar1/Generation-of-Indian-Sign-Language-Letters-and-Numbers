@@ -108,3 +108,16 @@ python train.py --num_classes 35 --image_size 128
 
 If facing any issue then create an issue in issue section. 
 Happy Learning
+
+Please cite us if using code/paper/dataset
+
+```
+@inproceedings{yadav2024generation,
+  title={Generation of Indian Sign Language Letters, Numbers, and Words},
+  author={Yadav, Ajeet Kumar and Kumar, Nishant and others},
+  booktitle={2024 International Conference on Intelligent Algorithms for Computational Intelligence Systems (IACIS)},
+  pages={1--6},
+  year={2024},
+  organization={IEEE}
+}
+```
